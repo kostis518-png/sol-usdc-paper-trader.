@@ -1,29 +1,32 @@
 # SOL/USDC Paper-Trading Report
 
 - Exact Binance Spot market: SOLUSDC (verified TRADING)
-- Data fetched: 2026-12-16T17:16:21.665000+00:00
+- Data fetched: 2026-12-17T13:09:32.032000+00:00
 - Interval: 15m; closed candles only
-- Latest closed candle: 2026-12-16T17:14:59.999000+00:00
-- Latest closed close: 53.6800 USDC
-- Current spot ticker (not candle close): 53.5600 USDC
+- Latest closed candle: 2026-12-17T12:59:59.999000+00:00
+- Latest closed close: 56.8700 USDC
+- Current spot ticker (not candle close): 56.9500 USDC
 
 ## Indicators
 
 | EMA20 | EMA50 | RSI14 | ATR14 |
 |---:|---:|---:|---:|
-| 54.2398 | 54.7834 | 29.14 | 0.3443 |
+| 56.6074 | 55.9859 | 65.94 | 0.2356 |
 
 ## Signal
 
-**NO ENTRY**
-Reason: EMA20 is not above EMA50; RSI14 is outside 52-68; close is not above EMA20.
+**PAPER LONG SETUP**
+- Reference close entry: 56.8700
+- Illustrative ATR stop: 56.5166
+- Illustrative 2R target: 57.5768
+- Simulated execution would occur at next candle open.
 
 ## 30-day rolling backtest
 
-- Closed trades: 81
-- Realized net P&L: -168.19 USDC (1,000 USDC initial equity)
-- Win rate: 27.16%
-- Maximum marked-to-market drawdown: 16.82%
+- Closed trades: 75
+- Realized net P&L: -135.41 USDC (1,000 USDC initial equity)
+- Win rate: 29.33%
+- Maximum marked-to-market drawdown: 15.46%
 - Assumed fee: 0.10% each side; slippage: 0.05% each side
 - Risk budget: 0.50% equity; stop: 1.5x ATR; target: 2.0R
 
